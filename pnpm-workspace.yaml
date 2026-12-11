@@ -104,7 +104,7 @@ catalog:
   'mdast-util-to-markdown': 2.1.2
   'micromark': 4.0.2
   'micromark-extension-gfm': 3.0.0
-  'minimatch': 10.2.6
+  'minimatch': 11.0.10
   'neosanitize': 0.3.0
   # nock — HTTP mocking for tests (disableNetConnect() + stubs). Pinned back
   # from the @mswjs/interceptors rewrite: npm deprecates 15.0.0 ("released
